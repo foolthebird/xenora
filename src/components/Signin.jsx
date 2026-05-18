@@ -22,7 +22,7 @@ const Signin = () => {
       data.append("password", password);
 
       const response = await axios.post(
-        "http://johnson.alwaysdata.net/api/signin",
+        "/api/signin",
         data
       );
 

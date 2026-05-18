@@ -36,7 +36,7 @@ const Signup = () => {
       data.append("phone", phone);
 
       const response = await axios.post(
-        "http://johnson.alwaysdata.net/api/signup",
+        "/api/signup",
         data
       );
 
