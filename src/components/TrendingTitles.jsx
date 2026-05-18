@@ -33,7 +33,7 @@ const TrendingTitles = ({ onAddToCart, onOpenModal, activeTab, searchQuery = '' 
     const fetchGames = async () => {
       setLoading(true);
       try {
-        const response = await axios.get("http://johnson.alwaysdata.net/api/get_product_details");
+        const response = await axios.get('/api/get_product_details');
         const filteredData = activeTab === 'home' 
           ? response.data 
           : response.data.filter(item => item.category === activeTab);
